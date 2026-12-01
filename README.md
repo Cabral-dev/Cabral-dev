@@ -1,6 +1,6 @@
 # Hi there, I'm Lucas 👋
 
-Olá! Me chamo Lucas e sou estudante de Engenharia de Software. Sou desenvolvedor Backend com foco na criação de aplicações, APIs e sistemas.
+Estudante de Engenharia de Software. Sou desenvolvedor Backend com foco na criação de aplicações, APIs e sistemas.
 
 ### Linguagens e Ferramentas
 
